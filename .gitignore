@@ -1,0 +1,8 @@
+.env
+state.json
+bot.lock
+*.pyc
+__pycache__/
+/tmp/
+*.log
+.DS_Store

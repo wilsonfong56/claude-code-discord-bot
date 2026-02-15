@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.claude.discord-approval</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/path/to/python3</string>
+        <string>/path/to/bot.py</string>
+    </array>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>DISCORD_APPROVAL_BOT_TOKEN</key>
+        <string>YOUR_BOT_TOKEN</string>
+        <key>DISCORD_APPROVAL_CHANNEL_ID</key>
+        <string>YOUR_CHANNEL_ID</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/discord_approval_bot.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/discord_approval_bot.log</string>
+</dict>
+</plist>
